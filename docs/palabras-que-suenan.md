@@ -9,3 +9,5 @@ Se conserva el funcionamiento de la versión original. Los proyectos se guardan 
 
 Pruebas: node --test tests/palabras-rhythm.test.mjs.
 Al actualizar, conservar el contador app:palabras, canonical y acceso para saltar al contenido. Mantener los créditos de audio incluidos en la app.
+
+Actualización de la interfaz compacta: fuente e521cb5f148b961ece573b7e6c924932856cd6e0, en work/palabras-que-suenan/dist del proyecto APPS musicales. Composición y banco en una pantalla, selector de categorías, paginación del banco, diálogos de melodía y palabra propia, pantalla completa y tempo inicial de 60 ppm. Se conservan audio, rhythm.mjs, formato de proyectos, contador y canonical del dominio.
